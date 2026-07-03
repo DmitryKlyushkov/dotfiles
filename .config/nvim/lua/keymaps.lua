@@ -121,3 +121,6 @@ M.map("n", "J", "Jx")
 -- Open Color Picker Window
 M.map("n", "<Leader>cp", "<cmd>lua require('oklch-color-picker').pick_under_cursor({ fallback_open = {} })<cr>")
 M.map("n", "<C-f>", telescope_grep_word)
+-- Enable undotree
+vim.cmd("packadd nvim.undotree")
+M.map("n", "<leader>u", require("undotree").open)
