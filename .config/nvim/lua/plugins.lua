@@ -7,7 +7,7 @@ end
 vim.cmd([[packadd packer.nvim]])
 
 packer.startup(function(use)
-	use("wbthomason/packer.nvim") -- Neovim Plugin Manager
+	-- use("wbthomason/packer.nvim") -- Neovim Plugin Manager (disable when packer is installed with AUR)
 	use("williamboman/mason.nvim") -- Package Manager
 	use({
 		"svrana/neosolarized.nvim", -- Solarized Theme
